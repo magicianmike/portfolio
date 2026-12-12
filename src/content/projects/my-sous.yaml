@@ -18,8 +18,8 @@ hero:
   light: ../../assets/projects/my-sous/hero-light.jpg
   dark: ../../assets/projects/my-sous/hero-dark.jpg
   alt: >-
-    The MySous home page, headed "Find what goes with what, and why.", with three steps: find an ingredient, fill your
-    basket, and see what to make.
+    The MySous home page: three taped cards for the steps, find an ingredient, fill your basket and see what to make,
+    above "Find what goes with what, and why.", a search box and a pan of chicken thighs.
 highlights:
   - heading: A dish arrives filled in, and says why
     body: >-
