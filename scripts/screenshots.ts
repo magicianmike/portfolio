@@ -10,8 +10,11 @@ import { chromium, type Page } from '@playwright/test'
 import { spawn } from 'node:child_process'
 import { mkdir } from 'node:fs/promises'
 
-/** `scrollTo` is a Playwright selector to bring to the top of the screen first, for what's below the fold. */
-type Shot = { name: string; path: string; phone?: boolean; scrollTo?: string }
+/**
+ * `click` is a Playwright selector to press first, such as a card that turns over. `scrollTo` is one to bring to the top
+ * of the screen, for what's below the fold.
+ */
+type Shot = { name: string; path: string; phone?: boolean; click?: string; scrollTo?: string }
 type Target = { slug: string; base: string; shots: Shot[] }
 
 const SELF = 'http://localhost:4399'
@@ -22,8 +25,9 @@ const targets: Target[] = [
     base: 'https://my-sous.mjmfx.com',
     shots: [
       { name: 'hero', path: '/' },
-      { name: 'filled-in', path: '/suggestions?with=chicken-thigh,garlic', scrollTo: 'h2:text-is("Suggestions")' },
-      { name: 'sourced', path: '/ingredients/basil' },
+      // From just above the dish's status, so the sticky header doesn't cover it.
+      { name: 'filled-in', path: '/formulas/pan-sauce?with=chicken-thigh,garlic', scrollTo: 'text=Serves' },
+      { name: 'sourced', path: '/ingredients/basil', click: 'main button:has-text("Tomato")' },
       { name: 'basket-phone', path: '/suggestions?with=chicken-thigh,garlic,lemon', phone: true },
     ],
   },
@@ -71,6 +75,11 @@ async function capture(target: Target) {
         reducedMotion: 'reduce',
       })
       await page.goto(target.base + shot.path, { waitUntil: 'networkidle' })
+      if (shot.click) {
+        // Settle first, so the click lands on a page that's ready for it.
+        await settle(page)
+        await page.locator(shot.click).first().click()
+      }
       if (shot.scrollTo) {
         await page
           .locator(shot.scrollTo)

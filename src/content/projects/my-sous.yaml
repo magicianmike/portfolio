@@ -30,30 +30,32 @@ highlights:
       light: ../../assets/projects/my-sous/filled-in-light.jpg
       dark: ../../assets/projects/my-sous/filled-in-dark.jpg
       alt: >-
-        A pan sauce suggestion for a basket of chicken thigh and garlic, marked "Needs 1 more", saying it also needs an
-        acid, that lemon pairs best, and where chicken thigh and garlic are common together.
-  - heading: Sourced, by rule
+        The pan sauce page for a basket of chicken thigh and garlic, marked "Needs 1 more" and saying it also needs an
+        acid, with lemon pairing best. What goes in lists chicken thigh and garlic as yours, and lemon, parsley and
+        fresh chile as suggested.
+  - heading: Regional, and sourced by rule
     body: >-
-      Every Pairing cites at least one source with a link, from cooks and writers in each tradition, culinary
-      institutions and official bodies. There's no model in the app, so every claim can be checked, and the build
-      refuses content that breaks the rules.
+      Every Pairing gives its reason in plain language and cites at least one source with a link, from cooks and
+      writers in each tradition, culinary institutions and official bodies. Cuisines are named at the level people cook
+      in, Ligurian or Sichuan, never "Mediterranean". There's no model in the app, so every claim can be checked, and
+      the build refuses content that breaks the rules.
     shot:
       light: ../../assets/projects/my-sous/sourced-light.jpg
       dark: ../../assets/projects/my-sous/sourced-dark.jpg
       alt: >-
-        The basil page: a photo of basil, common in Southern Italian and Ligurian cooking, and what pairs well with it,
-        such as tomato and garlic, each with a one-line reason.
+        The basil page: "What goes with basil?", which can be narrowed to Southern Italian or Ligurian cooking, with
+        tomato turned over to say why: basil often finishes ripe tomatoes in Southern Italian cooking.
   - heading: Any basket is a link
     body: >-
       The basket lives in the address, so Back and Forward step through changes and a shared link reopens the same
-      basket. On a phone the basket is a bar at the foot of the screen with a row of its own, so it never covers the
-      control you're on.
+      basket. Each Ingredient in it is a polaroid on a linen table, with all six places on one screen, and What to make
+      sorts the dishes by how close each is to ready.
     shot:
       light: ../../assets/projects/my-sous/basket-phone-light.jpg
       dark: ../../assets/projects/my-sous/basket-phone-dark.jpg
       alt: >-
-        MySous on a phone: What to make, with chicken thigh, garlic and lemon in the basket and more ingredients to
-        add.
+        MySous on a phone: What to make, with six dishes for a basket of chicken thigh, garlic and lemon, and room for
+        one more.
 next:
   - >-
     Rescue: guided help when something goes wrong mid-cook, like a split sauce or too much salt. It's where a language
